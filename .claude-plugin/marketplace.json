@@ -1,0 +1,13 @@
+{
+  "name": "scientific-writing-log",
+  "owner": {
+    "name": "Scientific writing research"
+  },
+  "plugins": [
+    {
+      "name": "scientific-writing-log",
+      "source": "./scientific-writing-log-plugin",
+      "description": "Study logging for scientific writing, with the student's consent"
+    }
+  ]
+}

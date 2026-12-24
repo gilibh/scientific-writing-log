@@ -1,0 +1,5 @@
+{
+  "participant_code": "P01",
+  "token": "PUT-THE-PARTICIPANT-TOKEN-HERE",
+  "endpoint": "https://script.google.com/macros/s/PUT-YOUR-DEPLOYMENT-ID-HERE/exec"
+}
