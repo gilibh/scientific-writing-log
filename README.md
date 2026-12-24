@@ -2,11 +2,23 @@
 
 A Claude Code plugin that records how students write a paper, for a research study, with their consent.
 
-Windows only.
+Works on Windows and Mac.
 
 ## Installation
 
-**You need:** a paid Claude plan, [VS Code](https://code.visualstudio.com) with the **Claude Code** extension, [Python](https://www.python.org/downloads/) (check `Add python.exe to PATH`), [Git](https://git-scm.com/download/win), and the `scientific-writing-log.json` file from the researcher.
+**You need:**
+
+- A paid Claude plan
+- [VS Code](https://code.visualstudio.com) with the **Claude Code** extension
+- The `scientific-writing-log.json` file from the researcher
+- Git and Python:
+
+| | Windows | Mac |
+|---|---|---|
+| Install | [Git](https://git-scm.com/download/win) and [Python](https://www.python.org/downloads/) (check `Add python.exe to PATH`) | Open **Terminal** and run `xcode-select --install` (installs both) |
+| Check | `python --version` | `python3 --version` |
+
+**Steps:**
 
 1. In the Claude message box, type `/plugins`.
 2. **Marketplaces** tab: add `gilibh/scientific-writing-log`.
@@ -47,8 +59,9 @@ To the researcher's server. You can read your copy in `study-log.md` in your pap
 
 | Problem | Solution |
 |---|---|
-| No explanation after `Hi` | Check the file name and folder, run **Developer: Reload Window** (`Ctrl+Shift+P`), and open a new chat. |
+| No explanation after `Hi` | Check the file name and folder, run **Developer: Reload Window** (`Ctrl+Shift+P`, on Mac `Cmd+Shift+P`), and open a new chat. |
 | Claude asks you to move the file | Move it into your paper folder and open a new chat. |
+| Mac: nothing reaches the researcher, and Python was installed from python.org | In **Applications → Python**, double-click **Install Certificates.command**. |
 | No internet | Keep working. The data is sent later. |
 
 Do not share `scientific-writing-log.json`. It is personal.
